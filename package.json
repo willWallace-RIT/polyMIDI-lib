@@ -1,0 +1,31 @@
+{
+  "name": "polymidi-lib",
+  "version": "0.1.0",
+  "description": "Minimal MIDI + SF2 playback library with clean stop/play/playLoop controls and Web Audio fallback.",
+  "type": "module",
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "default": "./src/polymidi-core.js"
+    },
+    "./core": "./src/polymidi-core.js",
+    "./fallback": "./src/fallback-synth.js"
+  },
+  "files": [
+    "src/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "midi",
+    "sf2",
+    "soundfont",
+    "web-audio",
+    "spessasynth",
+    "game-audio"
+  ],
+  "license": "MIT"
+}
