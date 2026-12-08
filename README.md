@@ -27,8 +27,11 @@ sfx.play(); // Calling play() again stops and restarts immediately
 API
 
 `​PolyMidiLib.load({ midi, sf2?, libUrl?, workletUrl? })`-> Returns a SoundHandle.
+
 `​handle.play()` -> Stops any active playback of this sound and plays once.
+
 `​handle.playLoop()` -> Stops any active playback of this sound and plays on a loop.
+
 `​handle.stop()` -> Stops active playback and clears scheduled timers/nodes.
 
 ​License
