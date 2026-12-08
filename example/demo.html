@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>polymidi-lib Demo</title>
+</head>
+<body>
+  <button id="play-sfx">Play SFX (Rapid Restart)</button>
+  <button id="play-loop">Loop Music</button>
+  <button id="stop-all">Stop All</button>
+
+  <script type="module">
+    import { PolyMidiLib } from "../src/index.js";
+
+    const sfx = await PolyMidiLib.load({
+      midi: "../assets/sfx/hit.mid",
+      sf2: "../assets/sf2/bank.sf2"
+    });
+
+    const music = await PolyMidiLib.load({
+      midi: "../assets/music/theme.mid",
+      sf2: "../assets/sf2/bank.sf2"
+    });
+
+    document.getElementById("play-sfx").addEventListener("click", () => sfx.play());
+    document.getElementById("play-loop").addEventListener("click", () => music.playLoop());
+    document.getElementById("stop-all").addEventListener("click", () => {
+      sfx.stop();
+      music.stop();
+    });
+  </script>
+</body>
+</html>
